@@ -1,75 +1,229 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>emjviray</title>
-
-  <style>
-    body {
-      margin: 0;
-      height: 100vh;
-      font-family: "Times New Roman", Times, serif;
-      background: #ffffff;
-      color: #000000;
-    }
-
-    .container {
-      height: 100%;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-    }
-
-    /* Top navigation (larger, higher) */
-    .nav {
-      margin-top: 100px;
-      font-size: 28px;
-      text-align: center;
-    }
-
-    .nav a {
-      color: #000;
-      text-decoration: none;
-    }
-
-    .nav a:hover {
-      text-decoration: underline;
-    }
-
-    /* Name (smaller, lower) */
-    .name {
-      margin-top: 260px;
-      font-size: 20px;
-      text-align: center;
-    }
-
-    .name a {
-      color: #000;
-      text-decoration: none;
-    }
-
-    .name a:hover {
-      text-decoration: underline;
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emmanuel Viray III | Baseball Analytics</title>
+<meta name="description" content="Portfolio of Emmanuel Viray III: machine learning and data science for baseball strategy, UC San Diego Cognitive Science.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&amp;family=Archivo+Narrow:wght@600;700&amp;family=STIX+Two+Text:ital@0;1&amp;display=swap">
+<style>
+body{margin:0}
+.hero{--pad:48;--u:1px;--name:clamp(28px,9vw,60px)}
+@media (max-height:2400px){.hero{min-height:calc(100vh - 1in);min-height:calc(100svh - 1in)}}
+/* Thin dividers run as wide as the front page's content, so they start under its text. */
+.ln::before{content:"";position:absolute;top:-1px;left:50%;width:100%;height:1px;transform:translateX(-50%);background:#8995A8}
+@media (min-width:1050px){main{--u:var(--fit,clamp(.75px,min(100vw / 1450,(100vh - 1in) / 668),1.6px))}.ln::before{width:max(100%,1120 * var(--u))}}
+@media (min-width:1050px){.hero{--u:var(--fit,clamp(.75px,min(100vw / 1450,(100vh - 1in) / 668),1.6px));--name:calc(62 * var(--u))}.intro{text-align:justify;text-align-last:justify}}
+@media (min-width:1050px){.hero>div{min-height:calc(680 * var(--u))}.hl{display:flex;flex-direction:column}.hl::after{content:"";order:2;flex:1 1 calc(24 * var(--u))}.hl>*{order:1;flex:none}.hero{--down:clamp(4px,(100svh - 600px) * .08,14 * var(--u))}.hl>*,.hn{position:relative;top:var(--down)}.hl>.intro{order:3;top:0}.hl>.hp,.hl>h1{margin-bottom:calc(14 * var(--u))!important}.hl>h1+.hp{margin-bottom:0!important}}
+@media (min-width:1050px) and (max-height:2400px){.hero{--pad:26}.hero::before{content:"";flex:1 1 0}.hero::after{content:"";flex:2 1 0}.hero>div{flex:0 1 auto;min-height:min(calc(680 * var(--u)),calc(100svh - 1in - 52 * var(--u)))}}
+@media (max-width:430px){.hero{--u:.95px}.hn{--u:.86px;font-size:calc(17 * var(--u))}}
+@media (max-width:1049px){.hl{text-align:center}.hp,.hn{justify-content:center!important}.intro{margin:0 auto!important;text-align:left}.hf{margin:0 auto!important}}
+.pic:hover,.pic:focus-visible{outline:3px solid #F2B632;outline-offset:3px}
+@media (max-width:1066px){.lg{position:static!important;width:100%!important;height:100px!important;object-position:left}}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+a{color:#1D4E89}a:hover,a:focus-visible{color:#F2B632!important}
+.pic:hover,.pic:focus-visible{color:inherit!important}
+.hn a:hover,.hn a:focus-visible{background:#F2B632!important;border-color:#F2B632!important;color:#13233F!important}
+@media (max-width:989px){.eh{margin-bottom:24px!important}}
+@media (min-width:1067px){.xp{text-align:justify;text-align-last:justify}}
+@media (max-width:1066px){a.lg{width:100px!important;margin-right:calc(100% - 100px)}}
+@media (max-width:1066px){.xp{max-width:none!important}.bk{display:none}}
+.ball{border-radius:50%!important;outline-offset:4px!important}
+.cube:hover,.cube:focus-visible{outline:none}
+.ring{visibility:hidden}.cube:hover .ring,.cube:focus-visible .ring{visibility:visible}
+@media (max-width:1066px){.cube{position:relative!important;left:0!important;top:0!important}.ring{margin-left:-3.2px}}
+@media (min-width:930px){.xd{flex:0 0 50%!important}}
+@media (min-width:1067px){.lg{left:-29px!important}.lg+div{position:relative;left:117px}}
+.pdf{display:block;width:100%;height:min(740px,100vh - 133px);height:min(740px,100svh - 133px);border:0}
+.pdf-phone{display:none}
+@media (max-width:700px),(pointer:coarse){.pdf{display:none}.pdf-phone{display:block;max-width:560px;margin:0 auto;font-weight:700}.pdf-phone span{display:block;padding:14px 0}}
+</style>
 </head>
-
 <body>
-  <div class="container">
+<div id="page" style="font-family: Archivo, sans-serif; color: #16233A; background: #B8C0CC; font-size: 17px; line-height: 1.55">
 
-    <div class="nav">
-      <a href="experience.html">Experience </a>|
-      <a href="leadership.html">Leadership </a>|
-      <a href="honors.html">Honors </a>|
-      <a href="projects.html">Projects </a>
+<header id="top" class="hero" style="background: #13233F; color: #FFFFFF; padding: calc(var(--pad) * var(--u)) 5%; font-size: calc(17 * var(--u)); box-sizing: border-box; display: flex; flex-direction: column; justify-content: center">
+<div style="display: flex; flex-wrap: wrap; gap: calc(48 * var(--u)) calc(64 * var(--u)); align-items: stretch; width: 100%; max-width: calc(1120 * var(--u)); margin: 0 auto">
+<div class="hl" style="flex: 1 1 calc(400 * var(--u)); min-width: 0">
+<div class="hp" style="display: flex; gap: calc(12 * var(--u)); margin-bottom: calc(20 * var(--u))">
+<div style="display: flex; align-items: flex-start; flex: 0 1 calc(274 * var(--u)); min-width: 0; border-radius: calc(6 * var(--u)); overflow: hidden">
+<img width="960" height="1082" src="portfolio/headshot.jpg" alt="Emmanuel Viray III smiling in a UC San Diego Cognitive Science shirt" style="flex: 0 1 calc(137 * var(--u)); width: calc(137 * var(--u)); min-width: 0; aspect-ratio: 640 / 790; height: auto; object-fit: cover; display: block">
+<img width="640" height="790" src="portfolio/at-bat.jpg" alt="Emmanuel Viray III at bat in a white Spartans jersey" style="flex: 0 1 calc(137 * var(--u)); width: calc(137 * var(--u)); min-width: 0; aspect-ratio: 640 / 790; height: auto; object-fit: cover; display: block">
+</div>
+<nav aria-label="Social links" style="display: flex; flex-direction: column; justify-content: center">
+<a class="pic" href="mailto:emjviray@gmail.com" aria-label="Email Emmanuel" style="width: calc(36 * var(--u)); height: calc(36 * var(--u)); display: flex; align-items: center; justify-content: center; border-radius: calc(8 * var(--u))"><img width="400" height="271" src="portfolio/email.png" alt="" style="width: calc(27 * var(--u)); height: auto; display: block"></a>
+<a class="pic" href="https://www.linkedin.com/in/emmanuel-viray/" aria-label="LinkedIn profile" style="width: calc(36 * var(--u)); height: calc(36 * var(--u)); display: flex; align-items: center; justify-content: center; border-radius: calc(8 * var(--u))"><img width="360" height="360" src="portfolio/linkedin.png" alt="" style="width: calc(25 * var(--u)); height: auto; display: block"></a>
+<a class="pic" href="https://github.com/emjviray" aria-label="GitHub profile" style="width: calc(36 * var(--u)); height: calc(36 * var(--u)); display: flex; align-items: center; justify-content: center; border-radius: calc(8 * var(--u))"><img src="portfolio/github.svg" alt="" style="width: calc(27 * var(--u)); height: auto; display: block"></a>
+</nav>
+</div>
+<h1 style="margin: 0 0 calc(20 * var(--u)); font-family: 'Archivo Narrow', sans-serif; font-size: var(--name); white-space: nowrap; line-height: 1.02; font-weight: 700">Emmanuel Viray&nbsp;III</h1>
+<div class="hp" style="display: flex; flex-wrap: wrap; align-items: center; gap: calc(10 * var(--u)) calc(14 * var(--u)); margin-bottom: calc(36 * var(--u))">
+<img width="426" height="426" src="portfolio/ucsd-seal.png" alt="University of California, San Diego seal" style="width: calc(76 * var(--u)); height: calc(76 * var(--u)); display: block">
+<p style="margin: 0; font-size: calc(18 * var(--u)); line-height: 1.4; font-weight: 600">B.S. Cognitive Science<br>Specialized in Machine Learning<br><span style="font-weight: 400; color: #F2B632">University of California, San Diego</span></p>
+</div>
+<p class="intro" style="margin: 0; font-size: calc(19 * var(--u)); max-width: calc(410 * var(--u)); text-wrap: wrap">Hi, I grew up playing baseball in the Bay Area. Now I use machine learning to uncover deeper insights into baseball strategy. I built models and visualizations using Python and SQL for UC San Diego Baseball. I was also an undergraduate researcher on applied metacognition advised by neuroscience professor Steven Barrera for UC San Diego's Department of Cognitive Science.</p>
+</div>
+<div style="flex: 1 1 calc(480 * var(--u)); min-width: 0; display: flex; flex-direction: column; gap: calc(48 * var(--u))">
+<nav aria-label="Main" class="hn" style="display: flex; flex-wrap: wrap; gap: calc(10 * var(--u)); justify-content: flex-end">
+<a href="#work" style="border: 1px solid #8FA1BF; color: #FFFFFF; font-weight: 600; text-decoration: none; padding: calc(12 * var(--u)) calc(22 * var(--u)); border-radius: calc(4 * var(--u))">Projects</a>
+<a href="#experience" style="border: 1px solid #8FA1BF; color: #FFFFFF; font-weight: 600; text-decoration: none; padding: calc(12 * var(--u)) calc(22 * var(--u)); border-radius: calc(4 * var(--u))">Experience</a>
+<a href="#resume" style="border: 1px solid #8FA1BF; color: #FFFFFF; font-weight: 600; text-decoration: none; padding: calc(12 * var(--u)) calc(22 * var(--u)); border-radius: calc(4 * var(--u))">Resume</a>
+</nav>
+<figure class="hf" style="margin: auto 0 auto auto; width: 100%; max-width: calc(395 * var(--u))">
+<figcaption style="font-size: calc(18 * var(--u)); font-weight: 700; line-height: 1.25; margin-bottom: calc(18.5 * var(--u))">Does your next pitcher fit your ballpark?</figcaption>
+<a class="pic" href="https://medium.com/@tritonball/the-five-pitching-archetypes-a-study-on-their-performance-in-every-mlb-stadium-f6e81db860c8" aria-label="Read the Five Pitching Archetypes article on medium.com" style="display: block; border-radius: calc(6 * var(--u))"><img width="1357" height="917" src="portfolio/stadium-archetypes.png" alt="Scatter plot of MLB ballparks by environmental factors and field dimensions. Boston and Colorado sit far from the other parks." style="width: 100%; height: auto; display: block; border-radius: calc(6 * var(--u))"></a>
+<div style="display: flex; flex-wrap: wrap; gap: calc(12 * var(--u)) calc(16 * var(--u)); align-items: center; margin-top: calc(16 * var(--u))">
+<a class="pic" href="https://tritonball.org" aria-label="Visit the TritonBall Sports Analytics Club website" style="display: block; border-radius: 50%"><img width="298" height="298" src="portfolio/tritonball.png" alt="TritonBall Sports Analytics Club logo" style="width: calc(48 * var(--u)); height: calc(48 * var(--u)); display: block"></a>
+<a class="gl" href="https://medium.com/@tritonball/the-five-pitching-archetypes-a-study-on-their-performance-in-every-mlb-stadium-f6e81db860c8" style="color: #F2B632; font-size: calc(18 * var(--u)); font-weight: 700; padding: calc(10 * var(--u)) 0">View article on medium.com</a>
+</div>
+</figure>
+</div>
+</div>
+</header>
 
-    </div>
+<main style="max-width: 960px; margin: 0 auto; padding: 0 5%">
+<section id="work" style="padding: 112px 0 24px; scroll-margin-top: -56px">
+<h2 style="margin: 0 0 24px; font-family: 'Archivo Narrow', sans-serif; font-size: 54px; line-height: 1.1">Projects</h2>
 
-    <div class="name">
-      <a href="about.html">emjviray</a>
-    </div>
+<article style="display: flex; flex-wrap: wrap; gap: 20px 40px; align-items: center; padding-bottom: 32px">
+<div style="flex: 1 1 480px; min-width: 0">
+<h3 style="margin: 0 0 8px; font-size: 25px; line-height: 1.2"><a href="TriKirbyP.html" style="color: inherit; text-decoration: none">TriKirby Index</a></h3>
+<p style="margin: 0 0 8px">Command metric for 18 UC San Diego pitchers across 9 pitch types that measures release point consistency by weighing pitch height and angles with random forests.</p>
+<p style="margin: 0; display: flex; flex-wrap: wrap; gap: 4px 24px; font-weight: 600"><a href="https://github.com/emjviray/TriKirby-Index" style="padding: 8px 0">Code</a></p>
+</div>
+<div style="flex: 0 1 370px; min-width: 0">
+<p style="margin: 0 0 10px; font-size: 18px; line-height: 1.3; font-weight: 700; text-wrap: balance">Does your pitcher repeat his release on every pitch?</p>
+<figure style="margin: 0"><a class="pic" href="TriKirbyP.html" aria-label="Read the TriKirby Index write-up" style="display: block; color: inherit; text-decoration: none; background: #FFFFFF; padding: 16px 18px; box-sizing: border-box; border-radius: 6px">
 
-  </div>
+<p role="math" aria-label="TriKirby equals beta 1 times vertical release angle percentile, plus beta 2 times horizontal release angle percentile, plus beta 3 times vertical release point percentile, plus beta 4 times horizontal release point percentile" style="margin: 0; font-family: 'STIX Two Text', 'Times New Roman', serif; font-size: 21px; line-height: 1.65; display: grid; grid-template-columns: auto auto 1fr; column-gap: 8px">
+<span>TriKirby<sub style="font-size: 0.68em; font-style: italic; line-height: 0">p,t</sub></span><span>=</span><span><i>β</i><sub style="font-size: 0.68em; line-height: 0">1</sub> · sd_vra_pct<sub style="font-size: 0.68em; font-style: italic; line-height: 0">p,t</sub></span>
+<span></span><span>+</span><span><i>β</i><sub style="font-size: 0.68em; line-height: 0">2</sub> · sd_hra_pct<sub style="font-size: 0.68em; font-style: italic; line-height: 0">p,t</sub></span>
+<span></span><span>+</span><span><i>β</i><sub style="font-size: 0.68em; line-height: 0">3</sub> · sd_vrel_pct<sub style="font-size: 0.68em; font-style: italic; line-height: 0">p,t</sub></span>
+<span></span><span>+</span><span><i>β</i><sub style="font-size: 0.68em; line-height: 0">4</sub> · sd_hrel_pct<sub style="font-size: 0.68em; font-style: italic; line-height: 0">p,t</sub></span>
+</p>
+</a></figure>
+</div>
+</article>
+
+<article class="ln" style="display: flex; flex-wrap: wrap; gap: 20px 40px; align-items: center; padding: 32px 0; border-top: 1px solid transparent; position: relative">
+<div style="flex: 1 1 480px; min-width: 0">
+<h3 style="margin: 0 0 8px; font-size: 25px; line-height: 1.2"><a href="ArchetypesP.html" style="color: inherit; text-decoration: none">Five Pitching Archetypes</a></h3>
+<p style="margin: 0 0 8px">Defined 5 pitching styles using K-means clustering on 60 MLB starters, then scored 150 pitcher–stadium pairings on PCA heat maps to find each style’s best and worst ballparks. Found that city weather, altitude and field dimensions influence pitching performance.</p>
+<p style="margin: 0; display: flex; flex-wrap: wrap; gap: 4px 24px; font-weight: 600"><a href="https://github.com/emjviray/FiveArchetypes" style="padding: 8px 0">Code</a></p>
+</div>
+<div style="flex: 0 1 370px; min-width: 0">
+<p style="margin: 0 0 10px; font-size: 18px; line-height: 1.3; font-weight: 700; text-wrap: balance">Which ballpark brings out the best in your pitcher?</p>
+<figure style="margin: 0"><a class="pic" href="ArchetypesP.html" aria-label="Read the Five Pitching Archetypes write-up" style="display: block; color: inherit; text-decoration: none; background: #FFFFFF; padding: 8px; box-sizing: border-box; border-radius: 6px">
+<img width="1357" height="917" src="portfolio/stadium-archetypes.png" alt="Scatter plot of MLB ballparks by environmental factors and field dimensions" style="width: 100%; height: auto; display: block; margin: 0 auto">
+</a></figure>
+</div>
+</article>
+
+<article class="ln" style="display: flex; flex-wrap: wrap; gap: 20px 40px; align-items: center; padding: 32px 0; border-top: 1px solid transparent; position: relative">
+<div style="flex: 1 1 480px; min-width: 0">
+<h3 style="margin: 0 0 8px; font-size: 25px; line-height: 1.2"><a href="BasketballP.html" style="color: inherit; text-decoration: none">NBA AI Engineering</a></h3>
+<p style="margin: 0 0 8px">Designed an NBA court that optimizes team shooting efficiency and shot selection. Trained a neural network on court geometry and an XGBoost model on shot success, then tested 231 court sizes in Monte Carlo simulations of 2014–2025 playoff shots.</p>
+<p style="margin: 0; display: flex; flex-wrap: wrap; gap: 4px 24px; font-weight: 600"><a href="https://github.com/AnthonyAbumanneh/NBA-ENGINEERING" style="padding: 8px 0">Code</a></p>
+</div>
+<div style="flex: 0 1 370px; min-width: 0">
+<p style="margin: 0 0 10px; font-size: 18px; line-height: 1.3; font-weight: 700; text-wrap: balance">Would a bigger court fix the NBA's three-point problem?</p>
+<figure style="margin: 0"><a class="pic" href="BasketballP.html" aria-label="Read the NBA AI Engineering write-up" style="display: block; color: inherit; text-decoration: none; background: #FFFFFF; padding: 8px; box-sizing: border-box; border-radius: 6px">
+<img width="1080" height="482" src="portfolio/nba-curry-shots.png" alt="Two half-court charts for Stephen Curry: 447 observed shot attempts, and predicted attempt density with the three-point arc moved to 24.75 feet" style="width: 100%; height: auto; display: block; margin: 0 auto">
+</a></figure>
+</div>
+</article>
+
+<article class="ln" style="display: flex; flex-wrap: wrap; gap: 20px 40px; align-items: center; padding: 32px 0; border-top: 1px solid transparent; position: relative">
+<div style="flex: 1 1 480px; min-width: 0">
+<h3 style="margin: 0 0 8px; font-size: 25px; line-height: 1.2"><a href="MLClassifierP.html" style="color: inherit; text-decoration: none">Five Classifiers, Four Datasets</a></h3>
+<p style="margin: 0 0 8px">Compared the accuracy and F1 scores of logistic regression, decision trees, random forests, k-nearest neighbors and support vector machines across four datasets.</p>
+<p style="margin: 0; display: flex; flex-wrap: wrap; gap: 4px 24px; font-weight: 600"><a href="https://github.com/emjviray/ML-Classifier-Evaluation" style="padding: 8px 0">Code</a></p>
+</div>
+<div style="flex: 0 1 370px; min-width: 0">
+<p style="margin: 0 0 10px; font-size: 18px; line-height: 1.3; font-weight: 700; text-wrap: balance">Which machine learning model should you try first?</p>
+<figure style="margin: 0"><a class="pic" href="MLClassifierP.html" aria-label="Read the Five Classifiers, Four Datasets write-up" style="display: block; color: inherit; text-decoration: none; background: #FFFFFF; padding: 8px; box-sizing: border-box; border-radius: 6px">
+<img width="571" height="353" src="portfolio/classifier-accuracy.png" alt="Line chart of average test accuracy by train and test split for five classifiers. Random forest is highest at every split." style="width: 100%; height: auto; display: block; margin: 0 auto">
+</a></figure>
+</div>
+</article>
+</section>
+
+<section id="experience" style="padding: 56px 0; border-top: 3px solid #13233F">
+<h2 class="eh" style="margin: 0 0 54px; font-family: 'Archivo Narrow', sans-serif; font-size: 54px; line-height: 1.1">Experience</h2>
+<div style="display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-wrap: wrap; gap: 6px 56px; min-height: 130px; position: relative"><img width="216" height="216" class="lg" src="portfolio/ucsd-baseball.jpg" alt="UC San Diego Baseball logo" style="position: absolute; left: -146px; top: 0; width: 130px; height: 130px; object-fit: contain; border-radius: 6px"><div style="flex: 1 1 300px"><b style="font-size: 25px; line-height: 1.2">Data Science Intern</b><br>UC San Diego Baseball, NCAA Division I<br><span style="color: #3B475B">Jan 2026 – Jun 2026</span></div><p class="xd" style="flex: 2 1 480px; min-width: 0; margin: 0"><span class="xp" style="display: block; max-width: 480px">Developed machine learning pipelines, regression models and <br class="bk">recurring visualizations in Python (pandas, NumPy, Matplotlib, <br class="bk">Seaborn), using SQL in Google Cloud’s BigQuery Storage. <br class="bk">Deployed the <a href="TriKirbyP.html">TriKirby Index</a> as a live command statistic for <br class="bk">18 pitchers, and built a BigQuery pitcher fatigue analysis <br class="bk">of eight metrics used at the 2026 Big West Championship <br class="bk">Tournament. Tagged, collected, cleaned and validated pitch-<br class="bk">level data in TrackMan OS at practices, scrimmages and <br class="bk">NCAA Division I games. Ran the camera setup that <br class="bk">captured pitchers’ practice footage for review. Compiled <br class="bk">scouting reports from TruMedia data and Excel spreadsheets <br class="bk">of opposing rosters, and explained the results to coaches <br class="bk">and players in plain terms to support in-game decisions.</span></p></div>
+<div class="ln" style="display: flex; flex-wrap: wrap; gap: 6px 56px; min-height: 130px; position: relative; padding-top: 32px; border-top: 1px solid transparent"><img width="216" height="187" class="lg" src="portfolio/ucsd-cogsci.png" alt="UC San Diego Cognitive Science logo" style="position: absolute; left: -146px; top: 32px; width: 130px; height: 130px; object-fit: contain; border-radius: 6px"><div style="flex: 1 1 300px"><b style="font-size: 25px; line-height: 1.2">Undergraduate Researcher</b><br>UC San Diego Cognitive Science<br><span style="color: #3B475B">Mar 2026 – Jun 2026</span></div><p class="xd" style="flex: 2 1 480px; min-width: 0; margin: 0"><span class="xp" style="display: block; max-width: 480px">Researched how 4 UC San Diego pitchers could use <br class="bk">the <a href="TriKirbyP.html">TriKirby Index</a> to apply metacognition and self-regulated <br class="bk">learning to their pitch command, advised by Professor Steven <br class="bk">Barrera. Ran exploratory data analysis on TrackMan data <br class="bk">in Python (pandas, scikit-learn, Matplotlib, Seaborn), and <br class="bk">weighted the index with a random forest against a logistic <br class="bk">regression baseline. Collected and cleaned the study data, <br class="bk">wrote the research thesis, and reported the findings to pitching <br class="bk">coach Matt Harvey for games, bullpens and biomechanical <br class="bk">training. Selected to present the index to Department Chair <br class="bk">Dr. Bradley Voytek as part of a proposal for UC San <br class="bk">Diego’s future Sports Management master’s degree program.</span></p></div>
+<div class="ln" style="display: flex; flex-wrap: wrap; gap: 6px 56px; min-height: 130px; position: relative; padding-top: 32px; border-top: 1px solid transparent"><a class="lg pic cube" href="https://aisc-ucsd.netlify.app" aria-label="AI Collective website" style="position: absolute; left: -146px; top: 32px; width: 130px; height: 130px; border-radius: 6px; display: block"><img width="202" height="216" src="portfolio/ai-collective.png" alt="" style="width: 100%; height: 100%; object-fit: contain; object-position: inherit; display: block"><svg class="ring" viewBox="0 0 130 130" width="100%" height="100%" fill="none" stroke="#F2B632" stroke-width="3" aria-hidden="true" style="position: absolute; left: 0; top: 0; overflow: visible"><path d="M57.2 -4.2Q65.0 -8.7 72.8 -4.1L124.2 26.1Q132.0 30.7 132.0 39.7L132.0 92.4Q132.0 101.4 124.2 105.8L72.9 134.7Q65.0 139.1 57.2 134.7L5.4 105.8Q-2.5 101.4 -2.5 92.4L-2.5 39.7Q-2.5 30.7 5.3 26.2Z"></path></svg></a><div style="flex: 1 1 300px"><b style="font-size: 25px; line-height: 1.2">Project Lead</b><br>Artificial Intelligence Collective<br><span style="color: #3B475B">Nov 2025 – Jun 2026</span></div><p class="xd" style="flex: 2 1 480px; min-width: 0; margin: 0"><span class="xp" style="display: block; max-width: 480px">Contributed in teams to build end-to-end machine learning <br class="bk">projects in Python, PyTorch, scikit-learn and XGBoost, from <br class="bk">data collection and feature engineering through model training, <br class="bk">evaluation and presentation. One became <a href="BasketballP.html">NBA AI Engineering</a>, <br class="bk">a court simulation built with a neural network, XGBoost and <br class="bk">Monte Carlo methods. Managed engineers and designers, and <br class="bk">presented results to technical and non-technical audiences at <br class="bk">Envision 2026 and the HTK Project Showcase. After being <br class="bk">promoted to Vice President of Internal Operations, organized <br class="bk">meetings and ran workflows, documentation, onboarding, <br class="bk">mentorship and internal communications for board members <br class="bk">and leadership of an AI club of more than 350 members.</span></p></div>
+<div class="ln" style="display: flex; flex-wrap: wrap; gap: 6px 56px; min-height: 130px; position: relative; padding-top: 32px; border-top: 1px solid transparent"><a class="lg pic ball" href="https://tritonball.org" aria-label="TritonBall Sports Analytics website" style="position: absolute; left: -146px; top: 32px; width: 130px; height: 130px; border-radius: 6px; display: block"><img width="298" height="298" src="portfolio/tritonball.png" alt="" style="width: 100%; height: 100%; object-fit: contain; object-position: inherit; display: block"></a><div style="flex: 1 1 300px"><b style="font-size: 25px; line-height: 1.2">Baseball Research Analyst</b><br>TritonBall Sports Analytics<br><span style="color: #3B475B">May 2025 – Jun 2026</span></div><p class="xd" style="flex: 2 1 480px; min-width: 0; margin: 0"><span class="xp" style="display: block; max-width: 480px">Published <a href="https://medium.com/@tritonball/the-five-pitching-archetypes-a-study-on-their-performance-in-every-mlb-stadium-f6e81db860c8">Five Pitching Archetypes</a>, a machine learning study <br class="bk">on Medium for the public baseball analytics community. <br class="bk">Grouped 60 MLB starters into five pitching styles with PCA <br class="bk">and K-means clustering in Python (pandas, NumPy, scikit-<br class="bk">learn, Matplotlib, Seaborn). Combined Statcast-derived pitching <br class="bk">metrics with weather, altitude and field dimensions for all 30 <br class="bk">MLB ballparks, then scored 150 pitcher–stadium pairings on <br class="bk">heat maps. Found that Power pitchers had the lowest average <br class="bk">ERA of the five styles, 2.92 against 3.68 for the full sample.</span></p></div>
+<div class="ln" style="display: flex; flex-wrap: wrap; gap: 6px 56px; min-height: 130px; position: relative; padding-top: 32px; border-top: 1px solid transparent"><img width="216" height="216" class="lg" src="portfolio/pinole-valley.png" alt="Pinole Valley High School logo" style="position: absolute; left: -146px; top: 32px; width: 130px; height: 130px; object-fit: contain; border-radius: 6px"><div style="flex: 1 1 300px"><b style="font-size: 25px; line-height: 1.2">Varsity Baseball Player</b><br>Pinole Valley High School<br><span style="color: #3B475B">Apr 2018 – Jun 2022</span></div><p class="xd" style="flex: 2 1 480px; min-width: 0; margin: 0"><span class="xp" style="display: block; max-width: 480px">Four-year varsity shortstop and second baseman, senior co-<br class="bk">captain and 2022 All-League honoree with 25 hits, a .397 <br class="bk">average and an .833 OPS. Played in Cooperstown, New York, <br class="bk">and represented the California All-Stars in Havana, Cuba, in <br class="bk">2018. Also played over 10 years of travel ball on scouting select <br class="bk">teams across Northern California, and coached youth baseball.</span></p></div>
+</div>
+</section>
+
+<section id="resume" style="padding: 56px 0 92px; scroll-margin-top: -32px; border-top: 3px solid #13233F">
+<h2 style="margin: 0 0 32px; font-family: 'Archivo Narrow', sans-serif; font-size: 54px; line-height: 1.1">Resume</h2>
+<embed class="pdf" src="Emmanuel-Viray-Resume.pdf#navpanes=0&amp;view=Fit" type="application/pdf" title="Resume of Emmanuel Viray III">
+<a class="pdf-phone" href="Emmanuel-Viray-Resume.pdf"><img width="1870" height="2420" src="portfolio/resume-page.png" alt="Resume of Emmanuel Viray III, one page: education at UC San Diego, experience with UC San Diego Baseball, Cognitive Science research, the Artificial Intelligence Collective and varsity baseball, and projects Five Pitching Archetypes and NBA AI Engineering" style="width: 100%; height: auto; display: block"><span>Open resume (PDF)</span></a>
+</section>
+</main>
+
+<footer style="background: #13233F; padding: 32px 5%">
+<p style="margin: 0 auto; max-width: 1120px; font-size: 18px; font-weight: 600; color: #F2B632"><a class="gl" href="https://youtu.be/OBg9mSIqLRE" style="color: #F2B632">Thanks for your time!</a></p>
+</footer>
+<button type="button" id="to-top" aria-label="Back to top" style="position: fixed; top: 0; left: 50%; z-index: 20; width: 44px; height: 44px; margin: 0 0 0 -22px; padding: 0; box-sizing: border-box; border: 2px solid currentColor; border-radius: 50%; background: transparent; color: #13233F; cursor: pointer; display: flex; align-items: center; justify-content: center; transform: translateY(-56px); visibility: hidden"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V4M5 11L12 4L19 11"></path></svg></button>
+</div>
+<script>
+// Keep the front page's size when someone zooms the browser, so zooming really enlarges it.
+// (It is sized from the window, and browser zoom shrinks the window's measured size.)
+(function () {
+  var page = document.getElementById("page"), ratio = window.devicePixelRatio;
+  function fit() {
+    if (window.devicePixelRatio !== ratio) return;
+    var u = Math.min(window.innerWidth / 1450, (window.innerHeight - 96) / 668);
+    page.style.setProperty("--fit", Math.max(0.75, Math.min(1.6, u)) + "px");
+  }
+  fit();
+  window.addEventListener("resize", fit);
+})();
+// Back-to-top arrow: drops 96px as the page scrolls down, pixel for pixel,
+// and lifts away 3 seconds after scrolling stops.
+(function () {
+  var arrow = document.getElementById("to-top"), head = document.getElementById("top");
+  var calm = window.matchMedia("(prefers-reduced-motion: reduce)");
+  var last = window.scrollY, timer;
+  function place(y, ease) {
+    arrow.style.transition = ease && !calm.matches ? "transform .4s ease-in, visibility 0s .4s" : "none";
+    arrow.style.transform = "translateY(" + (y - 56) + "px)";
+    arrow.style.visibility = y > 0 ? "visible" : "hidden";
+  }
+  window.addEventListener("scroll", function () {
+    var moved = window.scrollY - last;
+    if (!moved) return;
+    last = window.scrollY;
+    var now = new DOMMatrix(getComputedStyle(arrow).transform).m42 + 56;
+    place(calm.matches ? (moved > 0 ? 96 : 0) : Math.max(0, Math.min(96, now + moved)), false);
+    var box = arrow.getBoundingClientRect();
+    arrow.style.color = head.getBoundingClientRect().bottom > box.top + 22 ? "#F2B632" : "#13233F";
+    clearTimeout(timer);
+    timer = setTimeout(function () { place(0, true); }, 3000);
+  }, { passive: true });
+  arrow.addEventListener("click", function () {
+    window.scrollTo({ top: 0, behavior: calm.matches ? "auto" : "smooth" });
+  });
+})();
+</script>
+<script>
+// Coming back from a project page (swipe right, or the Back button) lands on Projects.
+(function () {
+  function store(set) { try { if (set) sessionStorage.setItem("fromProject", set); else { var v = sessionStorage.getItem("fromProject"); sessionStorage.removeItem("fromProject"); return v; } } catch (e) {} }
+  function jump() { document.getElementById("work").scrollIntoView({ behavior: "instant", block: "start" }); }
+  var nav = performance.getEntriesByType("navigation")[0];
+  if (store() && nav && nav.type === "back_forward") {
+    history.scrollRestoration = "manual";
+    jump();
+    window.addEventListener("load", function () { jump(); setTimeout(function () { history.scrollRestoration = "auto"; }, 0); });
+  }
+  window.addEventListener("pageshow", function (e) { if (e.persisted && store()) jump(); });
+})();
+</script>
 </body>
 </html>

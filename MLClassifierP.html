@@ -1,85 +1,67 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>ML Classifier</title>
-  <style>
-    body {
-      font-family: "Times New Roman", serif;
-      max-width: 800px;
-      margin: auto;
-      line-height: 1.6;
-    }
-    h1, h2, h3 {
-      text-align: center;
-    }
-    a {
-      color: blue;
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Five Classifiers, Four Datasets | Emmanuel Viray III</title>
+<meta name="description" content="Five Classifiers, Four Datasets, a project by Emmanuel Viray III.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&amp;family=Archivo+Narrow:wght@600;700&amp;family=STIX+Two+Text:ital@0;1&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#1D4E89}a:hover,a:focus-visible{color:#F2B632!important}
+.nv a{color:#FFFFFF}.gl{color:#F2B632}
+.hn a:hover,.hn a:focus-visible{background:#F2B632;border-color:#F2B632!important;color:#13233F!important}
+.pv:focus-visible{outline:3px solid #F2B632;outline-offset:-3px}
+@media (max-width:700px){.hn{gap:8px!important;justify-content:flex-start!important}.hn a:not([aria-label]){padding:10px 14px!important}.facts{grid-template-columns:minmax(0,1fr)!important}}
+
+.pdf{display:block;width:100%;height:812px;border:0;border-radius:6px}.pdf-phone{display:none}
+@media (max-width:700px),(pointer:coarse){.pdf{display:none}.pdf-phone{display:block}}
+</style>
 </head>
-
 <body>
-<div style="text-align:center;">
-  <a href="https://emjviray.github.io/index.html"><img src="home3.jpg" alt="Home" style="width:40px; height:40px;"></a>
+<div style="font-family: Archivo, sans-serif; color: #16233A; background: #B8C0CC; font-size: 17px; line-height: 1.55">
+<header style="background: #13233F; color: #FFFFFF; padding: 32px 5% 40px">
+<nav aria-label="Main" class="hn" style="display: flex; max-width: 1120px; margin: 0 auto"><a href="index.html#work" aria-label="Back to projects" style="border: 1px solid #8FA1BF; color: #FFFFFF; width: 48px; height: 48px; box-sizing: border-box; border-radius: 4px; display: flex; align-items: center; justify-content: center; padding: 0"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12H4"></path><path d="m11 5-7 7 7 7"></path></svg></a></nav>
+<div class="nv" style="max-width: 1120px; margin: 48px auto 0">
+<h1 style="margin: 0 0 8px; font-family: 'Archivo Narrow', sans-serif; font-size: clamp(44px, 9vw, 72px); line-height: 1.02; font-weight: 700">Five Classifiers, Four Datasets</h1>
+<p style="margin: 0; font-size: 18px; font-weight: 700; display: flex; flex-wrap: wrap; gap: 0 28px"><a class="gl" href="https://github.com/emjviray/ML-Classifier-Evaluation" aria-label="Repo: Five Classifiers, Four Datasets" style="display: inline-block; color: #F2B632; padding: 10px 0">REPO</a></p>
 </div>
-<h1>Supervised Machine Learning Classifier Performance Evaluation</h1>
+</header>
+<main style="padding: 0 5%"><div style="max-width: 1120px; margin: 0 auto">
+<section aria-label="Paper" style="padding: 56px 0 0"><embed class="pdf" src="ml-classifier-study.pdf#navpanes=0" type="application/pdf" title="Five Classifiers, Four Datasets paper">
+<div class="pdf-phone" style="border-radius: 6px; overflow: hidden; background: #282828">
+<div style="display: flex; flex-wrap: wrap; gap: 4px 24px; align-items: center; justify-content: space-between; background: #3C3C3C; color: #FFFFFF; padding: 4px 20px; font-size: 16px"><span>Five Classifiers, Four Datasets paper, 15 pages</span><a class="gl" href="ml-classifier-study.pdf" style="font-weight: 700; padding: 10px 0; color: #F2B632">Open PDF</a></div>
+<div class="pv" role="region" aria-label="Five Classifiers, Four Datasets paper" tabindex="0" style="height: 760px; overflow-y: auto; padding: 20px; box-sizing: border-box">
+<div style="max-width: 760px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px">
+<img width="893" height="4668" src="portfolio/ml-classifier-study-1.png" alt="Five Classifiers, Four Datasets paper, pages 1 to 4 of 15" loading="lazy" style="width: 100%; height: auto; display: block">
+<img width="893" height="4668" src="portfolio/ml-classifier-study-2.png" alt="Five Classifiers, Four Datasets paper, pages 5 to 8 of 15" loading="lazy" style="width: 100%; height: auto; display: block">
+<img width="893" height="4668" src="portfolio/ml-classifier-study-3.png" alt="Five Classifiers, Four Datasets paper, pages 9 to 12 of 15" loading="lazy" style="width: 100%; height: auto; display: block">
+<img width="893" height="3497" src="portfolio/ml-classifier-study-4.png" alt="Five Classifiers, Four Datasets paper, pages 13 to 15 of 15" loading="lazy" style="width: 100%; height: auto; display: block">
+</div></div></div></section>
+<section aria-label="Technical skills" style="padding: 56px 0 0"><div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 24px 40px"><p style="margin: 0; line-height: 1.5"><b>Tools</b><br><span style="color: #16233A">Python, scikit-learn, Matplotlib, Seaborn</span></p><p style="margin: 0; line-height: 1.5"><b>Models</b><br><span style="color: #16233A">Random Forest, Logistic Regression, Decision Trees, K-Nearest Neighbors, Support Vector Machines (SVM)</span></p><p style="margin: 0; line-height: 1.5"><b>Tuning</b><br><span style="color: #16233A">Hyperparameter Tuning, RandomizedSearchCV, Cross-Validation</span></p><p style="margin: 0; line-height: 1.5"><b>Evaluation</b><br><span style="color: #16233A">Train/Test Split Analysis, Accuracy and F1 Score Evaluation, Confusion Matrix, Bias-Variance Tradeoff Analysis, Error Curve Visualization</span></p><p style="margin: 0; line-height: 1.5"><b>Data</b><br><span style="color: #16233A">Data Preprocessing, One-Hot Encoding, Binary Classification</span></p></div></section>
+<section class="facts" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 40px 48px; margin-top: 56px; padding: 56px 0 72px; border-top: 3px solid #13233F">
+<div><h3 style="margin: 0 0 16px; font-size: 25px; line-height: 1.2; font-weight: 700; color: inherit">Organizations</h3><div style="display: flex; flex-direction: column; gap: 16px"><div style="display: flex; gap: 14px; align-items: center"><img width="216" height="187" src="portfolio/org-cognitive-science.png" alt="" style="flex: none; width: 52px; height: 52px; object-fit: contain; border-radius: 4px"><p style="margin: 0; line-height: 1.4"><b>Department of Cognitive Science</b><br><span style="color: #3B475B">University of California, San Diego<br>COGS 118A, Supervised Machine Learning Algorithms</span></p></div></div></div>
+<div><h3 style="margin: 0 0 16px; font-size: 25px; line-height: 1.2; font-weight: 700; color: inherit">Contributors</h3><div style="display: flex; flex-direction: column; gap: 16px"><p style="margin: 0; line-height: 1.4"><b>Emmanuel Viray III</b><br><span style="color: #3B475B">Author, Undergraduate Student in Cognitive Science</span></p></div></div>
+<div><h3 style="margin: 0 0 16px; font-size: 25px; line-height: 1.2; font-weight: 700; color: inherit">Timeline</h3><div style="display: flex; flex-direction: column; gap: 16px"><p style="margin: 0; line-height: 1.4"><b>Sept 2025 – Jan 2026</b></p></div></div>
+</section>
+</div></main>
+<div aria-hidden="true" style="background: #13233F; height: 92px"></div>
+</div>
 
-<p style="text-align:center;">
-  Cognitive Science - Undergraduate Student
-</p>
-
-<p style="text-align:center;">
-  <a href="https://github.com/emjviray/ML-Classifier-Evaluation">GitHub Repository</a><br>
-</p>
-  <h3>Organizations:</h3>
-<p>
-COGS 118A - Unsupervised Machinen Learning Algorithms<br>
-Department of Cognitive Science - University of California, San Diego
-</p>
-
-<h3>Contributors:</h3>
-<p>
-</p>
-
-<h3>Project Description:</h3>
-
-<h3>
-Conducted a systematic benchmark study comparing five supervised machine learning classifiers — Logistic Regression, Decision Trees, 
-  Random Forest, K-Nearest Neighbors, and Support Vector Machines — across four real-world UCI datasets (Heart Disease, Adult Income, 
-  Wine Quality, and Bank Marketing). This search project ended up getting an (A-) which was the highest grade recieved from the Fall 2025
-  COGS 118A Supervised Machine Learning Models Course. Each model was optimized using RandomizedSearchCV with 3-fold stratified cross-validation, then 
-  evaluated across three train/test splits (20/80, 50/50, 80/20) and three independent trials per configuration to ensure stable, 
-  reproducible results. Performance was measured using accuracy, F1 score, and classification error, with findings visualized through
-  heatmaps, error curves, stability charts, and cross-validation scatterplots. Random Forest emerged as the strongest and most consistent
-  classifier across all datasets and conditions, while Logistic Regression proved reliable on structured data, and SVM showed the most 
-  instability without full tuning. The study demonstrated that classifier performance is shaped by both model architecture and inherent 
-  dataset difficulty, providing practical insight into model selection for applied machine learning contexts.
-</h3>
- <embed 
-  src="Machine Learning Classifier Performance Across Data Types (LinkedIn) (1).pdf" 
-  type="application/pdf" 
-  width="100%" 
-  height="900px"
-/>
-  
-
-<h3>Technical Skills:</h3>
-<p>
-Python, scikit-learn, Random Forest, Logistic Regression, Decision Trees, K-Nearest Neighbors, Support Vector Machines (SVM), Hyperparameter Tuning, 
-  RandomizedSearchCV, Cross-Validation, Train/Test Split Analysis, Accuracy & F1 Score Evaluation, Confusion Matrix, Bias-Variance Tradeoff Analysis,
-  Error Curve Visualization, Data Preprocessing, One-Hot Encoding, Binary Classification, matplotlib, seaborn
-</p>
-
-<h3>Project Timelines:</h3>
-<p>
-Sept 2025 - Jan. 2026
-</p>
-
-<h3>Additional Links/Resources:</h3>
-<p>
-(Add anything else here if needed)
-</p>
-
+<script>
+// Swiping right or pressing Back from here returns to Projects on the front page.
+// The arrow does the same, so a later swipe doesn't reopen this page.
+(function () {
+  window.addEventListener("pageshow", function () { try { sessionStorage.setItem("fromProject", "1"); } catch (e) {} });
+  var home = new URL("./", location.href).href, from = document.referrer.split(/[?#]/)[0];
+  var arrow = document.querySelector('a[aria-label="Back to projects"]');
+  arrow.addEventListener("click", function (e) {
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || history.length < 2) return;
+    if (from !== home && from !== home + "index.html") return;
+    e.preventDefault();
+    history.back();
+  });
+})();
+</script>
 </body>
 </html>

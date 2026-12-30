@@ -1,87 +1,157 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>TriKirby Index</title>
-  <style>
-    body {
-      font-family: "Times New Roman", serif;
-      max-width: 800px;
-      margin: auto;
-      line-height: 1.6;
-    }
-    h1, h2, h3 {
-      text-align: center;
-    }
-    a {
-      color: blue;
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TriKirby Index | Emmanuel Viray III</title>
+<meta name="description" content="TriKirby Index, a project by Emmanuel Viray III.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&amp;family=Archivo+Narrow:wght@600;700&amp;family=STIX+Two+Text:ital@0;1&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#1D4E89}a:hover,a:focus-visible{color:#F2B632!important}
+.nv a{color:#FFFFFF}.gl{color:#F2B632}
+.hn a:hover,.hn a:focus-visible{background:#F2B632;border-color:#F2B632!important;color:#13233F!important}
+.pv:focus-visible{outline:3px solid #F2B632;outline-offset:-3px}
+@media (max-width:700px){.hn{gap:8px!important;justify-content:flex-start!important}.hn a:not([aria-label]){padding:10px 14px!important}.facts{grid-template-columns:minmax(0,1fr)!important}}
+
+.ts{border-collapse:separate;border-spacing:0;background:#FFFFFF;font-size:15px;line-height:1.35}
+.ts th,.ts td{padding:9px 14px;border-bottom:1px solid #D5DBE4;font-weight:400}
+.ts tbody th{font-weight:600}
+.ts thead th{position:sticky;top:0;background:#13233F;color:#FFFFFF;font-weight:700}
+.tabs button{font:inherit;font-weight:600;color:#FFFFFF;background:none;border:0;border-bottom:3px solid transparent;padding:12px 14px;min-height:44px;cursor:pointer;white-space:nowrap}
+.tabs button:hover,.tabs button:focus-visible{color:#F2B632}
+.tabs button[aria-pressed=true]{color:#F2B632;border-bottom-color:#F2B632}
+
+.pdf{display:block;width:100%;height:812px;border:0;border-radius:6px}.pdf-phone{display:none}
+@media (max-width:700px),(pointer:coarse){.pdf{display:none}.pdf-phone{display:block}}
+</style>
 </head>
-
 <body>
-<div style="text-align:center;">
-  <a href="https://emjviray.github.io/index.html"><img src="home3.jpg" alt="Home" style="width:40px; height:40px;"></a>
+<div style="font-family: Archivo, sans-serif; color: #16233A; background: #B8C0CC; font-size: 17px; line-height: 1.55">
+<header style="background: #13233F; color: #FFFFFF; padding: 32px 5% 40px">
+<nav aria-label="Main" class="hn" style="display: flex; max-width: 1120px; margin: 0 auto"><a href="index.html#work" aria-label="Back to projects" style="border: 1px solid #8FA1BF; color: #FFFFFF; width: 48px; height: 48px; box-sizing: border-box; border-radius: 4px; display: flex; align-items: center; justify-content: center; padding: 0"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12H4"></path><path d="m11 5-7 7 7 7"></path></svg></a></nav>
+<div class="nv" style="max-width: 1120px; margin: 48px auto 0">
+<h1 style="margin: 0 0 8px; font-family: 'Archivo Narrow', sans-serif; font-size: clamp(44px, 9vw, 72px); line-height: 1.02; font-weight: 700">TriKirby Index</h1>
+<p style="margin: 0; font-size: 18px; font-weight: 700; display: flex; flex-wrap: wrap; gap: 0 28px"><a class="gl" href="https://github.com/emjviray/TriKirby-Index" aria-label="Repo: TriKirby Index on GitHub" style="display: inline-block; color: #F2B632; padding: 10px 0">REPO</a><a class="gl" href="https://docs.google.com/spreadsheets/d/1QiqFWBJFGO27JCjiTBFl6PCUcPCmV4MBuQfyOJikmoA/edit?usp=sharing" aria-label="Spreadsheet: TriKirby Index in Google Sheets" style="display: inline-block; color: #F2B632; padding: 10px 0">SPREADSHEET</a></p>
 </div>
-<h1>TriKirby Index</h1>
-
-<p style="text-align:center;">
-  Data Scientist<br>
-  Data Analyst Intern<br>
-  Undergraduate Cognitive Science Researcher - Applied Cognition
-</p>
-
-<p style="text-align:center;">
-  <a href="https://github.com/emjviray/TriKirby-Index">GitHub Repository</a><br>
-</p>
-  <h3>Organizations:</h3>
-<p>
-UC San Diego Tritons NCAA Division I Baseball - Pitching Staff<br>
-TritonBall Sports Analytics<br>
-Department of Cognitive Science - University of California, San Diego
-</p>
-
-<h3>Contributors:</h3>
-<p>
-Diego Osborne - Data Scientist Intern for UC San Diego Triton’s Baseball<br>
-Matt Harvey - UCSD Tritons Baseball Pitching Coach<br>
-Professor Steven Barrera - Cognitive Science Research Advisor
-</p>
-
-<h3>Project Description:</h3>
-
-<h3>
-The TriKirby Index is a machine learning-driven pitch command metric developed to quantify a pitcher’s ability to consistently repeat release mechanics
-  at the pitch-type level. Using TrackMan data from NCAA Division I baseball and UC San Diego fall scrimmages, the project models variability in vertical and horizontal 
-  release angle and location as indicators of command. These features are transformed into percentile-based consistency scores and combined into a single 
-  interpretable metric using Random Forest-derived feature importances, with Logistic Regression used as a baseline modeling approach. 
-  The resulting index enables cross-pitch and cross-player comparisons relative to NCAA benchmarks. This work provides actionable insights for coaching decisions, 
-  player development, and pitch design while also contributing to cognitive science research on learning and performance optimization in skilled athletes.
-</h3>
- <embed 
-  src="trikirby-paper.pdf" 
-  type="application/pdf" 
-  width="100%" 
-  height="900px"
-/>
-  
-
-<h3>Technical Skills:</h3>
-<p>
-Python, Logistic Regression, Random Forests, Cognitive Science, Embodied Cognition, VS Code, Seaborn, Data Visualization, Communication, Team Leadership, Data Analytics, Pandas, Data Collection, Data Cleaning, Kinematics, Project Management, Matplotlib, Mathematical Statistics, Machine Learning, Research and Development, TrackMan OS, CSV
-</p>
-
-<h3>Project Timelines:</h3>
-<p>
-February 2025 - June 2026: Data Collection - 2025 NCAA Baseball Season through Fall/Winter Offseason Bullpens and Scrimmages through 2026 NCAA Big West Conference Playoffs<br>
-December 2025 - February 2026: Pipeline Creation<br>
-March 2026 - June 2026: Applied Cognitive Science Research Thesis
-</p>
-
-<h3>Additional Links/Resources:</h3>
-<p>
-(Add anything else here if needed)
-</p>
-
+</header>
+<main style="padding: 0 5%"><div style="max-width: 1120px; margin: 0 auto">
+<section aria-label="Paper" style="padding: 56px 0 0"><embed class="pdf" src="trikirby-paper.pdf#navpanes=0" type="application/pdf" title="TriKirby Index paper">
+<div class="pdf-phone" style="border-radius: 6px; overflow: hidden; background: #282828">
+<div style="display: flex; flex-wrap: wrap; gap: 4px 24px; align-items: center; justify-content: space-between; background: #3C3C3C; color: #FFFFFF; padding: 4px 20px; font-size: 16px"><span>TriKirby Index paper, 5 pages</span><a class="gl" href="trikirby-paper.pdf" style="font-weight: 700; padding: 10px 0; color: #F2B632">Open PDF</a></div>
+<div class="pv" role="region" aria-label="TriKirby Index paper" tabindex="0" style="height: 760px; overflow-y: auto; padding: 20px; box-sizing: border-box">
+<div style="max-width: 760px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px">
+<img width="1020" height="1320" src="portfolio/trikirby-paper-1.png" alt="TriKirby Index paper, page 1 of 5" style="width: 100%; height: auto; display: block">
+<img width="1020" height="1320" src="portfolio/trikirby-paper-2.png" alt="TriKirby Index paper, page 2 of 5" style="width: 100%; height: auto; display: block">
+<img width="1020" height="1320" src="portfolio/trikirby-paper-3.png" alt="TriKirby Index paper, page 3 of 5" style="width: 100%; height: auto; display: block">
+<img width="1020" height="1320" src="portfolio/trikirby-paper-4.png" alt="TriKirby Index paper, page 4 of 5" style="width: 100%; height: auto; display: block">
+<img width="1020" height="1320" src="portfolio/trikirby-paper-5.png" alt="TriKirby Index paper, page 5 of 5" style="width: 100%; height: auto; display: block">
+</div></div></div></section>
+<section aria-label="Example scores" style="padding: 48px 0 0"><div class="sheet" style="border-radius: 6px; overflow: hidden; background: #FFFFFF">
+<div style="display: flex; flex-wrap: wrap; gap: 4px 24px; align-items: center; justify-content: space-between; background: #3C3C3C; color: #FFFFFF; padding: 4px 20px; font-size: 16px"><span style="padding: 9px 0">TriKirby Index 2026 Example: Devon King</span></div>
+<div class="tabs" role="group" aria-label="Spreadsheet tabs" style="display: flex; overflow-x: auto; background: #282828; font-size: 15px; padding: 0 6px"><button type="button" aria-pressed="true">Arsenal by Pitcher</button><button type="button" aria-pressed="false">How to Read</button></div>
+<div class="pv pane" role="region" aria-label="Arsenal by Pitcher" tabindex="0" style="max-height: 560px; box-sizing: border-box; overflow: auto; display: block"><table class="ts" aria-label="Devon King, arsenal, 2026" style="width: 100%; min-width: 760px"><thead><tr><th scope="col" style="width: 22%; text-align: left">Pitcher</th><th scope="col" style="width: 18%; text-align: left">Pitch type</th><th scope="col" style="width: 10%; text-align: center">TriKirby</th><th scope="col" style="width: 10%; text-align: center">VRA %</th><th scope="col" style="width: 10%; text-align: center">HRA %</th><th scope="col" style="width: 10%; text-align: center">vRel %</th><th scope="col" style="width: 10%; text-align: center">hRel %</th><th scope="col" style="width: 10%; text-align: center">n</th></tr></thead><tbody>
+<tr><th scope="row" style="text-align: left">King, Devon</th><td style="text-align: left">FourSeamFastBall</td><td style="text-align: center; background: #E3F1E4; color: #2A6430; font-weight: 700">0.794</td><td style="text-align: center; background: #E3F1E4; color: #16233A">0.807</td><td style="text-align: center; background: #FFFFFF; color: #16233A">0.558</td><td style="text-align: center; background: #E3F1E4; color: #16233A">1</td><td style="text-align: center; background: #E3F1E4; color: #16233A">0.988</td><td style="text-align: center">27</td></tr>
+<tr><th scope="row" style="text-align: left">King, Devon</th><td style="text-align: left">Slider</td><td style="text-align: center; background: #FFF9DC; color: #665400; font-weight: 700">0.557</td><td style="text-align: center; background: #FBE3E4; color: #16233A">0.233</td><td style="text-align: center; background: #E3F1E4; color: #16233A">0.778</td><td style="text-align: center; background: #E3F1E4; color: #16233A">0.82</td><td style="text-align: center; background: #FFFFFF; color: #16233A">0.48</td><td style="text-align: center">145</td></tr>
+<tr><th scope="row" style="text-align: left">King, Devon</th><td style="text-align: left">Fastball</td><td style="text-align: center; background: #FFF9DC; color: #665400; font-weight: 700">0.508</td><td style="text-align: center; background: #FBE3E4; color: #16233A">0.266</td><td style="text-align: center; background: #E3F1E4; color: #16233A">0.832</td><td style="text-align: center; background: #E3F1E4; color: #16233A">0.771</td><td style="text-align: center; background: #FBE3E4; color: #16233A">0.155</td><td style="text-align: center">242</td></tr>
+<tr><th scope="row" style="text-align: left">King, Devon</th><td style="text-align: left">Cutter</td><td style="text-align: center; background: #FBE3E4; color: #A32020; font-weight: 700">0.341</td><td style="text-align: center; background: #FBE3E4; color: #16233A">0.076</td><td style="text-align: center; background: #FFFFFF; color: #16233A">0.533</td><td style="text-align: center; background: #E3F1E4; color: #16233A">0.782</td><td style="text-align: center; background: #FBE3E4; color: #16233A">0.094</td><td style="text-align: center">45</td></tr>
+<tr><th scope="row" style="text-align: left">King, Devon</th><td style="text-align: left">Sweeper</td><td style="text-align: center; background: #FBE3E4; color: #A32020; font-weight: 700">0.07</td><td style="text-align: center; background: #FBE3E4; color: #16233A">0.022</td><td style="text-align: center; background: #FBE3E4; color: #16233A">0</td><td style="text-align: center; background: #FBE3E4; color: #16233A">0.222</td><td style="text-align: center; background: #FBE3E4; color: #16233A">0.133</td><td style="text-align: center">15</td></tr>
+</tbody></table></div>
+<div class="pv pane" role="region" aria-label="How to Read" tabindex="0" style="max-height: 560px; box-sizing: border-box; overflow: auto; display: none"><div style="max-width: 760px; margin: 0 auto; padding: 8px 24px 32px; display: flex; flex-direction: column; gap: 14px"><h3 style="margin: 16px 0 0; font-size: 20px; line-height: 1.3; font-weight: 700">What is the TriKirby Index?</h3>
+<p style="margin: 0; line-height: 1.55; white-space: pre-line"><b>Purpose</b>
+The TriKirby Index measures how consistently a pitcher repeats his release mechanics on each pitch type, compared to every qualifying NCAA Division I pitcher throwing the same pitch in the 2026 season.</p>
+<p style="margin: 0; line-height: 1.55; white-space: pre-line"><b>What it measures</b>
+For each pitch, four release components are tracked: Vertical Release Angle (VRA), Horizontal Release Angle (HRA), Vertical Release Height (vRel), and Horizontal Release Side (hRel). Lower pitch-to-pitch variation in these components = higher score.</p>
+<p style="margin: 0; line-height: 1.55; white-space: pre-line"><b>What it does NOT measure</b>
+Velocity, spin rate, movement, or effectiveness against hitters. A pitcher can have elite stuff and still score low if his mechanics are inconsistent.</p>
+<h3 style="margin: 16px 0 0; font-size: 20px; line-height: 1.3; font-weight: 700">How the score is calculated, step by step</h3>
+<p style="margin: 0; line-height: 1.55; white-space: pre-line"><b>Step 1 — Pull data</b>
+All 2026 NCAA D1 pitch data (~1.77M pitches, 654 teams)</p>
+<p style="margin: 0; line-height: 1.55; white-space: pre-line"><b>Step 2 — Compute variability</b>
+For each pitcher × pitch type combination, the standard deviation of VRA, HRA, vRel, and hRel is calculated. Lower standard deviation = more repeatable mechanics.</p>
+<p style="margin: 0; line-height: 1.55; white-space: pre-line"><b>Step 3 — NCAA percentile ranking</b>
+Each pitcher&#x27;s standard deviation is ranked against all qualifying NCAA D1 pitchers throwing that same pitch type (minimum 75 pitches).</p>
+<p style="margin: 0; line-height: 1.55; white-space: pre-line"><b>Step 4 — Beta weights</b>
+A Random Forest model is trained on all NCAA D1 data to predict where a pitch lands (plate location) from the four release features. The model&#x27;s feature importances tell us how much each component matters — HRA (~33%), VRA (~30%), hRel (~21%), vRel (~16%).</p>
+<p style="margin: 0; line-height: 1.55; white-space: pre-line"><b>Step 5 — Final TriKirby score</b>
+The four percentile scores are combined using the RF-derived weights: TriKirby = (0.30 × VRA_pct) + (0.33 × HRA_pct) + (0.16 × vRel_pct) + (0.21 × hRel_pct). Result is a single score from 0 to 1.</p>
+<h3 style="margin: 16px 0 0; font-size: 20px; line-height: 1.3; font-weight: 700">How to read the score</h3>
+<p style="margin: 0; line-height: 1.55; white-space: pre-line"><b>0 to 1 scale</b>
+Scores range from 0 to 1. A score of 0.75 means this pitcher&#x27;s release mechanics are more consistent than 75% of qualifying NCAA D1 pitchers who throw the same pitch type.</p>
+<p style="margin: 0; line-height: 1.55; white-space: pre-line"><b>0.80 and above</b>
+Elite release consistency vs. NCAA D1</p>
+<p style="margin: 0; line-height: 1.55; white-space: pre-line"><b>0.60 – 0.79</b>
+Above average</p>
+<p style="margin: 0; line-height: 1.55; white-space: pre-line"><b>0.40 – 0.59</b>
+Average</p>
+<p style="margin: 0; line-height: 1.55; white-space: pre-line"><b>0 – 0.39</b>
+High mechanical release variability</p>
+<h3 style="margin: 16px 0 0; font-size: 20px; line-height: 1.3; font-weight: 700">Column guide</h3>
+<p style="margin: 0; line-height: 1.55; white-space: pre-line"><b>Pitcher</b>
+Pitcher&#x27;s name</p>
+<p style="margin: 0; line-height: 1.55; white-space: pre-line"><b>TaggedPitchType</b>
+Pitch type as tagged in TrackMan (Fastball, Slider, Curveball, etc.)</p>
+<p style="margin: 0; line-height: 1.55; white-space: pre-line"><b>n</b>
+Number of pitches thrown of this type — the sample size behind the score</p>
+<p style="margin: 0; line-height: 1.55; white-space: pre-line"><b>TriKirby</b>
+Final composite release consistency score (0–1, higher = better)</p>
+<p style="margin: 0; line-height: 1.55; white-space: pre-line"><b>sd_vra_pct (Vertical Release Angle)</b>
+Vertical Release Angle consistency percentile vs. D1. Low score = arm angle varies vertically pitch to pitch</p>
+<p style="margin: 0; line-height: 1.55; white-space: pre-line"><b>sd_hra_pct (Horizontal Release Angle)</b>
+Horizontal Release Angle consistency percentile vs. D1. Low score = arm angle varies horizontally (most heavily weighted component)</p>
+<p style="margin: 0; line-height: 1.55; white-space: pre-line"><b>sd_vrel_pct (Vertical Release Height)</b>
+Vertical Release Height consistency percentile vs. D1. Low score = release point drifts up/down</p>
+<p style="margin: 0; line-height: 1.55; white-space: pre-line"><b>sd_hrel_pct (Horizontal Release Height)</b>
+Horizontal Release Side consistency percentile vs. D1. Low score = release point drifts left/right</p>
+<h3 style="margin: 16px 0 0; font-size: 20px; line-height: 1.3; font-weight: 700">Applications</h3>
+<p style="margin: 0; line-height: 1.55; white-space: pre-line"><b>Bullpen Sessions</b>
+The four component scores (sd_vra_pct, sd_hra_pct, sd_vrel_pct, sd_hrel_pct) tells where the inconsistency is coming from, not just that it exists. Instead of a vague &quot;your mechanics are off,&quot; he can say:Low sd_hra_pct → your horizontal arm angle is varying, look at your arm pathLow sd_vrel_pct → your release height is drifting, look at your posture/strideLow sd_hrel_pct → your release side is drifting, look at your arm slot</p>
+<p style="margin: 0; line-height: 1.55; white-space: pre-line"><b>Tunneling</b>
+If your fastball and curveball come out of your hand at the same angle from the same spot, a hitter can&#x27;t tell them apart until it&#x27;s too late. A pitcher with high TriKirby scores across multiple pitches is naturally tunneling well. The TriKirby can identify which pitch combinations have the best mechanical overlap.</p>
+<p style="margin: 0; line-height: 1.55; white-space: pre-line"><b>Pitch development priority list</b>
+If a pitcher&#x27;s fastball scores 0.75 but his slider scores 0.28, the slider mechanics might not be locked in yet. That pitch probably shouldn&#x27;t be relied on heavily in high-leverage situations until the score improves.</p>
+<h3 style="margin: 16px 0 0; font-size: 20px; line-height: 1.3; font-weight: 700">Important Notes</h3>
+<p style="margin: 0; line-height: 1.55; white-space: pre-line"><b>Score Interpretation</b>
+Just because the TriKirby Index score for a pitch is low does not mean the pitch is bad. A low score shows that the location in where pitcher releases the ball varies greatly.
+Ex: Devon King&#x27;s cutter scored 0.341. That means its release varies more than most D1 pitchers&#x27; cutters, not that it is a bad pitch.</p>
+<p style="margin: 0; line-height: 1.55; white-space: pre-line"><b>What it does NOT measure</b>
+The TriKirby tells you who is mechanically consistent, not who is effective. You&#x27;d want to pair it with a results metric (wOBA against, strikeout rate, whiff rate) to get the full picture. A pitcher can be mechanically consistent but hittable — and vice versa. The real value is when a pitcher has good stuff (velocity, movement) and a high TriKirby — that combination is extremely hard to hit.</p>
+</div></div>
+</div></section>
+<section aria-label="Technical skills" style="padding: 56px 0 0"><div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 24px 40px"><p style="margin: 0; line-height: 1.5"><b>Tools</b><br><span style="color: #16233A">Python, Pandas, Matplotlib, Seaborn, VS Code, TrackMan OS, CSV</span></p><p style="margin: 0; line-height: 1.5"><b>Modeling</b><br><span style="color: #16233A">Machine Learning, Random Forests, Logistic Regression, Mathematical Statistics</span></p><p style="margin: 0; line-height: 1.5"><b>Data</b><br><span style="color: #16233A">Data Collection, Data Cleaning, Data Analytics, Data Visualization</span></p><p style="margin: 0; line-height: 1.5"><b>Science</b><br><span style="color: #16233A">Cognitive Science, Embodied Cognition, Kinematics, Research and Development</span></p><p style="margin: 0; line-height: 1.5"><b>Teamwork</b><br><span style="color: #16233A">Communication, Team Leadership, Project Management</span></p></div></section>
+<section class="facts" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 40px 48px; margin-top: 56px; padding: 56px 0 72px; border-top: 3px solid #13233F">
+<div><h3 style="margin: 0 0 16px; font-size: 25px; line-height: 1.2; font-weight: 700; color: inherit">Organizations</h3><div style="display: flex; flex-direction: column; gap: 16px"><div style="display: flex; gap: 14px; align-items: center"><img width="216" height="216" src="portfolio/org-ucsd-baseball.jpg" alt="" style="flex: none; width: 52px; height: 52px; object-fit: contain; border-radius: 4px"><p style="margin: 0; line-height: 1.4"><b>UC San Diego Tritons Baseball</b><br><span style="color: #3B475B">NCAA Division I, pitching staff</span></p></div><div style="display: flex; gap: 14px; align-items: center"><img width="298" height="298" src="portfolio/org-tritonball.png" alt="" style="flex: none; width: 52px; height: 52px; object-fit: contain; border-radius: 4px"><p style="margin: 0; line-height: 1.4"><b>TritonBall Sports Analytics</b><br><span style="color: #3B475B">Club at UC San Diego</span></p></div><div style="display: flex; gap: 14px; align-items: center"><img width="216" height="187" src="portfolio/org-cognitive-science.png" alt="" style="flex: none; width: 52px; height: 52px; object-fit: contain; border-radius: 4px"><p style="margin: 0; line-height: 1.4"><b>Department of Cognitive Science</b><br><span style="color: #3B475B">University of California, San Diego</span></p></div></div></div>
+<div><h3 style="margin: 0 0 16px; font-size: 25px; line-height: 1.2; font-weight: 700; color: inherit">Contributors</h3><div style="display: flex; flex-direction: column; gap: 16px"><p style="margin: 0; line-height: 1.4"><b>Diego Osborn</b><br><span style="color: #3B475B">Data Scientist Intern, UC San Diego Baseball</span></p><p style="margin: 0; line-height: 1.4"><b>Matt Harvey</b><br><span style="color: #3B475B">Pitching Coach, UC San Diego Baseball</span></p><p style="margin: 0; line-height: 1.4"><b>Professor Steven Barrera</b><br><span style="color: #3B475B">Cognitive Science Research Advisor</span></p></div></div>
+<div><h3 style="margin: 0 0 16px; font-size: 25px; line-height: 1.2; font-weight: 700; color: inherit">Timeline</h3><div style="display: flex; flex-direction: column; gap: 16px"><p style="margin: 0; line-height: 1.4"><b>Data collection</b><br><span style="color: #3B475B">Feb 2025 – Jun 2026<br>2025 NCAA season, fall and winter bullpens and scrimmages, then the 2026 season through the Big West Conference playoffs</span></p><p style="margin: 0; line-height: 1.4"><b>Pipeline creation</b><br><span style="color: #3B475B">Dec 2025 – Feb 2026</span></p><p style="margin: 0; line-height: 1.4"><b>Applied Cognitive Science research thesis</b><br><span style="color: #3B475B">Mar 2026 – Jun 2026</span></p></div></div>
+</section>
+</div></main>
+<div aria-hidden="true" style="background: #13233F; height: 92px"></div>
+</div>
+<script>
+// Spreadsheet tabs: show the pane that matches the button.
+(function () {
+  var tabs = document.querySelectorAll(".tabs button"), panes = document.querySelectorAll(".pane");
+  tabs.forEach(function (tab, i) {
+    tab.addEventListener("click", function () {
+      tabs.forEach(function (t, j) { t.setAttribute("aria-pressed", j === i); panes[j].style.display = j === i ? "block" : "none"; });
+    });
+  });
+})();
+</script>
+<script>
+// Swiping right or pressing Back from here returns to Projects on the front page.
+// The arrow does the same, so a later swipe doesn't reopen this page.
+(function () {
+  window.addEventListener("pageshow", function () { try { sessionStorage.setItem("fromProject", "1"); } catch (e) {} });
+  var home = new URL("./", location.href).href, from = document.referrer.split(/[?#]/)[0];
+  var arrow = document.querySelector('a[aria-label="Back to projects"]');
+  arrow.addEventListener("click", function (e) {
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || history.length < 2) return;
+    if (from !== home && from !== home + "index.html") return;
+    e.preventDefault();
+    history.back();
+  });
+})();
+</script>
 </body>
 </html>
